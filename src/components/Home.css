@@ -1,0 +1,41 @@
+.table-container {
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.table-container h1 {
+  margin-bottom: 20px;
+  color: #b8ad17;
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+  box-shadow: 0 0 20px rgba(223, 11, 11, 0.1);
+}
+
+.styled-table thead tr {
+  background-color: #34db6e;
+  color: #621222;
+  text-align: center;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 12px 15px;
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #af1c9c;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+  background-color: #1aaae7;
+}
+
+.styled-table tbody tr:hover {
+  background-color: #5c0ae9;
+  transition: 0.3s;
+}
